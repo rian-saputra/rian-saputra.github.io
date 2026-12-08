@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:rgb(25, 25, 174);
+    margin: 50px;
+}
+
+h1 {
+    color:blueviolet;
+}
+
+h2{
+    color:black;
+}
+
+p { 
+    font-size: 18px;
+    color:aqua
+}
+
+.highlight {
+    background-color:lightgreen
+}
+
+img{
+    border: radius 50px;
+}
